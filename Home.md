@@ -2,9 +2,9 @@
 
 ## Pages
 
-### Login Page (`/pages/login.tsx`)
+### Login Page (`src/app/login/page.tsx`)
 
-### Welcome Page (`/pages/index.tsx`)
+### Welcome Page (`src/app/home/homePage/tsx`)
 - Main landing page with hero section
 - Navigation cards for Tickets and Map
 - Gradient animations and hover effects
@@ -17,7 +17,7 @@
 - Animated ticket cards
 - Checkout integration
 
-### Map Page (`/pages/map/page.tsx`) 
+### Map Page (`src/app/map/mapPage.tsx`) 
 - Interactive zoo map with pan/zoom
 - Animal location markers
 - Area highlights and paths
@@ -27,14 +27,14 @@
 
 ## Components
 
-### RootLayout (`/app/layout.tsx`)
+### RootLayout (`src/app/layout.tsx`)
 - Page transitions 
 - Navigation management
 - Footer integration
 - Font loading
 - Global styling
 
-### Footer (`/components/Footer.tsx`)
+### Footer (`src/components/Footer.tsx`)
 - Navigation links
 - Page transitions
 - Mobile-responsive design
@@ -52,8 +52,5 @@
 - Framer Motion
 - TypeScript
 
-## Contributing
-1. Fork repository
-2. Create feature branch
-3. Submit pull request
-4. Follow code style guide
+## Last updated date
+22.01.2025
